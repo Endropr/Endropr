@@ -5,7 +5,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/endro-presents-291b853ab)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:endropresents5@gmail.com)
 
-Full-stack developer based in Batumi.  
+Full-stack developer based in Batumi. 
 I build and ship products end-to-end: high-load backends, robust architectures, modern interfaces, and cloud infrastructure.
 
 **Main stack:** Go · React · TypeScript · PHP · PostgreSQL · Redis · Kafka · Docker · Cloudflare
